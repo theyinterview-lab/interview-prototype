@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Interview Workspace | inter.view</title>
+
+<link rel="stylesheet" href="workspace.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="page-shell">
+
+<header class="topbar">
+    <div class="brand">
+        <span class="brand-name">inter<span>.</span>view</span>
+        <span class="brand-divider"></span>
+        <span class="page-label">Interview workspace</span>
+    </div>
+
+    <div class="header-right">
+        <span class="demo-badge">DEMO SPACE</span>
+        <div class="user-avatar" id="headerAvatar">JD</div>
+    </div>
+</header>
+
+
+<main class="main-content">
+
+    <div class="breadcrumb">
+        Workspaces <span>/</span> Marketing &amp; Communications Officer
+    </div>
+
+    <section class="title-row">
+        <div>
+            <div class="eyebrow">INTERVIEW WORKSPACE</div>
+            <h1>Marketing &amp; Communications Officer</h1>
+            <p class="organisation">
+                Northstar Foundation <span>·</span> Colombo, Sri Lanka
+            </p>
+        </div>
+
+        <div class="view-switch">
+            <span class="view-label">VIEW AS</span>
+
+            <button class="view-button active"
+                    id="candidateSwitch"
+                    onclick="switchView('candidate')">
+                Candidate
+            </button>
+
+            <button class="view-button"
+                    id="employerSwitch"
+                    onclick="switchView('employer')">
+                Employer
+            </button>
+        </div>
+    </section>
+
+
+    <!-- SHARED INTERVIEW INFORMATION -->
+
+    <section class="briefing-card">
+
+        <div class="briefing-main">
+
+            <div class="briefing-date">
+                <div class="date-icon">18</div>
+                <div>
+                    <span class="small-label">INTERVIEW DATE</span>
+                    <strong>18 December 2026</strong>
+                    <span class="muted-text">Friday</span>
+                </div>
+            </div>
+
+            <div class="briefing-detail">
+                <span class="small-label">TIME</span>
+                <strong>10:30 – 11:30</strong>
+                <span class="muted-text">60 minutes</span>
+            </div>
+
+            <div class="briefing-detail">
+                <span class="small-label">FORMAT</span>
+                <strong>In person</strong>
+                <span class="muted-text">On-site interview</span>
+            </div>
+
+            <div class="briefing-detail location-detail">
+                <span class="small-label">LOCATION</span>
+                <strong>Colombo 07</strong>
+                <span class="muted-text">Northstar Foundation</span>
+            </div>
+
+        </div>
+
+        <div class="briefing-status">
+            <span class="status-dot"></span>
+            Confirmed
+        </div>
+
+        <details class="arrival-details">
+            <summary>View interview arrangements</summary>
+
+            <div class="arrival-content">
+                <p><strong>Venue:</strong> Northstar Foundation, Colombo 07.</p>
+                <p><strong>Arrival:</strong> Please arrive 10 minutes early.</p>
+                <p><strong>Contact:</strong> Sarah Perera, HR Coordinator.</p>
+            </div>
+        </details>
+
+    </section>
+
+
+    <!-- CANDIDATE EXPERIENCE -->
+
+    <div id="candidateView" class="workspace-view">
+
+        <div class="job-description-row">
+            <button class="job-description-button"
+                    onclick="showMessage('The original job description would open here.')">
+                <span class="document-icon">▤</span>
+                View original job description
+                <span class="external-icon">↗</span>
+            </button>
+        </div>
+
+
+        <section class="dashboard-grid">
+
+            <!-- PANEL -->
+
+            <article class="dashboard-card panel-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">MEET YOUR INTERVIEWERS</span>
+                        <h2>The panel</h2>
+                    </div>
+                    <span class="count-badge">02</span>
+                </div>
+
+                <div class="panel-person">
+                    <div class="person-avatar blue-avatar">AM</div>
+
+                    <div class="person-info">
+                        <strong>Amara Mendis</strong>
+                        <span>Head of Communications</span>
+                    </div>
+
+                    <details class="person-details">
+                        <summary>+</summary>
+                        <div class="person-popup">
+                            <strong>Amara Mendis</strong>
+                            <p>Leads communications strategy and public engagement.</p>
+                            <span>Interview focus: Communications and strategic thinking.</span>
+                        </div>
+                    </details>
+                </div>
+
+                <div class="panel-person">
+                    <div class="person-avatar green-avatar">RK</div>
+
+                    <div class="person-info">
+                        <strong>Ravi Karunaratne</strong>
+                        <span>HR Manager</span>
+                    </div>
+
+                    <details class="person-details">
+                        <summary>+</summary>
+                        <div class="person-popup">
+                            <strong>Ravi Karunaratne</strong>
+                            <p>Oversees people operations and recruitment.</p>
+                            <span>Interview focus: Experience and organisational fit.</span>
+                        </div>
+                    </details>
+                </div>
+
+                <div class="panel-note">
+                    <span>i</span>
+                    Get to know who's joining your conversation.
+                </div>
+
+            </article>
+
+
+            <!-- COMPETENCIES -->
+
+            <article class="dashboard-card competency-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">WHAT TO EXPECT</span>
+                        <h2>Areas of focus</h2>
+                    </div>
+                    <span class="count-badge">05</span>
+                </div>
+
+                <p class="card-description">
+                    Key areas the panel intends to explore.
+                </p>
+
+                <div class="competency-grid">
+
+                    <details class="competency-item">
+                        <summary><span class="competency-number">01</span>Communication</summary>
+                        <p>Communicating clearly across audiences and channels.</p>
+                    </details>
+
+                    <details class="competency-item">
+                        <summary><span class="competency-number">02</span>Strategic thinking</summary>
+                        <p>Planning, priorities and communications objectives.</p>
+                    </details>
+
+                    <details class="competency-item">
+                        <summary><span class="competency-number">03</span>Stakeholder management</summary>
+                        <p>Working with partners, teams and stakeholders.</p>
+                    </details>
+
+                    <details class="competency-item">
+                        <summary><span class="competency-number">04</span>Content development</summary>
+                        <p>Creating relevant and engaging communications.</p>
+                    </details>
+
+                    <details class="competency-item">
+                        <summary><span class="competency-number">05</span>Planning &amp; organisation</summary>
+                        <p>Managing responsibilities and competing priorities.</p>
+                    </details>
+
+                </div>
+
+                <div class="competency-note">
+                    These are areas of focus, not guaranteed questions.
+                </div>
+
+            </article>
+
+
+            <!-- AGENDA -->
+
+            <article class="dashboard-card agenda-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">YOUR INTERVIEW JOURNEY</span>
+                        <h2>Interview agenda</h2>
+                    </div>
+                    <span class="count-badge">60 MIN</span>
+                </div>
+
+                <div class="agenda-list">
+
+                    <details class="agenda-item">
+                        <summary>
+                            <span class="agenda-time">05</span>
+                            <span class="agenda-text">
+                                <strong>Welcome &amp; introductions</strong>
+                                <small>Getting started</small>
+                            </span>
+                            <span class="agenda-arrow">+</span>
+                        </summary>
+                        <p>Meet the panel and understand the conversation.</p>
+                    </details>
+
+                    <details class="agenda-item">
+                        <summary>
+                            <span class="agenda-time">15</span>
+                            <span class="agenda-text">
+                                <strong>Experience &amp; background</strong>
+                                <small>Your professional journey</small>
+                            </span>
+                            <span class="agenda-arrow">+</span>
+                        </summary>
+                        <p>Discuss your experience and relevant achievements.</p>
+                    </details>
+
+                    <details class="agenda-item">
+                        <summary>
+                            <span class="agenda-time">20</span>
+                            <span class="agenda-text">
+                                <strong>Competency questions</strong>
+                                <small>Your skills and approach</small>
+                            </span>
+                            <span class="agenda-arrow">+</span>
+                        </summary>
+                        <p>Explore relevant professional situations.</p>
+                    </details>
+
+                    <details class="agenda-item">
+                        <summary>
+                            <span class="agenda-time">10</span>
+                            <span class="agenda-text">
+                                <strong>Role-specific discussion</strong>
+                                <small>The position and expectations</small>
+                            </span>
+                            <span class="agenda-arrow">+</span>
+                        </summary>
+                        <p>Discuss responsibilities and role expectations.</p>
+                    </details>
+
+                    <details class="agenda-item">
+                        <summary>
+                            <span class="agenda-time">10</span>
+                            <span class="agenda-text">
+                                <strong>Your questions</strong>
+                                <small>A two-way conversation</small>
+                            </span>
+                            <span class="agenda-arrow">+</span>
+                        </summary>
+                        <p>Ask questions and clarify anything important.</p>
+                    </details>
+
+                </div>
+
+                <div class="agenda-total">
+                    <span>Total scheduled time</span>
+                    <strong>60 minutes</strong>
+                </div>
+
+            </article>
+
+
+            <!-- PREPARATION -->
+
+            <article class="dashboard-card action-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">BEFORE YOU MEET</span>
+                        <h2>Your preparation space</h2>
+                    </div>
+                    <span class="preparation-badge">GET READY</span>
+                </div>
+
+                <div class="action-grid">
+
+                    <button class="action-button"
+                            onclick="showMessage('Preparation guidance opened.')">
+                        <span class="action-icon">✦</span>
+                        <span class="action-text">
+                            <strong>Preparation guidance</strong>
+                            <small>Review helpful information</small>
+                        </span>
+                        <span class="action-arrow">↗</span>
+                    </button>
+
+                    <button class="action-button"
+                            onclick="openQuestionForm()">
+                        <span class="action-icon question-icon">?</span>
+                        <span class="action-text">
+                            <strong>Submit your questions</strong>
+                            <small>Share questions in advance</small>
+                        </span>
+                        <span class="action-arrow">↗</span>
+                    </button>
+
+                    <button class="action-button"
+                            onclick="showMessage('Post-interview information opened.')">
+                        <span class="action-icon follow-icon">→</span>
+                        <span class="action-text">
+                            <strong>After the interview</strong>
+                            <small>Understand the next steps</small>
+                        </span>
+                        <span class="action-arrow">↗</span>
+                    </button>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- CANDIDATE QUESTION STATUS -->
+
+        <section class="candidate-question-summary">
+            <div>
+                <span class="card-kicker">YOUR QUESTIONS</span>
+                <h2>Questions you've shared</h2>
+                <p>Keep track of the questions you've submitted and any responses.</p>
+            </div>
+
+            <div id="candidateQuestionsList" class="candidate-questions-list"></div>
+        </section>
+
+    </div>
+
+
+    <!-- EMPLOYER EXPERIENCE -->
+
+    <div id="employerView" class="workspace-view" hidden>
+
+        <div class="employer-welcome">
+            <div>
+                <span class="card-kicker">EMPLOYER WORKSPACE</span>
+                <h2>Good morning, Sarah.</h2>
+                <p>Everything you need to prepare for this interview, in one place.</p>
+            </div>
+
+            <div class="employer-role-badge">
+                <span class="status-dot"></span>
+                Interview scheduled
+            </div>
+        </div>
+
+
+        <!-- EMPLOYER STATUS -->
+
+        <section class="employer-status-grid">
+
+            <div class="status-card">
+                <span class="status-card-label">CANDIDATE</span>
+                <strong>Jordan De Silva</strong>
+                <small>Interview invitation accepted</small>
+            </div>
+
+            <div class="status-card">
+                <span class="status-card-label">PANEL PREPARATION</span>
+                <strong>2 of 3 complete</strong>
+                <small>One outstanding action</small>
+            </div>
+
+            <div class="status-card">
+                <span class="status-card-label">CANDIDATE QUESTIONS</span>
+                <strong id="employerQuestionCount">3 submitted</strong>
+                <small>Shared for your preparation</small>
+            </div>
+
+            <div class="status-card">
+                <span class="status-card-label">FOLLOW-UP PLAN</span>
+                <strong>Needs attention</strong>
+                <small>Decision timeline not set</small>
+            </div>
+
+        </section>
+
+
+        <!-- EMPLOYER DASHBOARD -->
+
+        <section class="employer-grid">
+
+
+            <!-- PANEL PREPARATION -->
+
+            <article class="dashboard-card employer-panel-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">YOUR INTERVIEW TEAM</span>
+                        <h2>Prepare your panel</h2>
+                    </div>
+                    <span class="count-badge">02</span>
+                </div>
+
+                <div class="panel-person">
+                    <div class="person-avatar blue-avatar">AM</div>
+                    <div class="person-info">
+                        <strong>Amara Mendis</strong>
+                        <span>Head of Communications</span>
+                    </div>
+                    <span class="complete-tag">Ready</span>
+                </div>
+
+                <div class="panel-person">
+                    <div class="person-avatar green-avatar">RK</div>
+                    <div class="person-info">
+                        <strong>Ravi Karunaratne</strong>
+                        <span>HR Manager</span>
+                    </div>
+                    <span class="complete-tag">Ready</span>
+                </div>
+
+                <button class="text-action"
+                        onclick="showMessage('Panel management opened in this demonstration.')">
+                    Manage panel introductions ↗
+                </button>
+
+                <div class="employer-divider"></div>
+
+                <span class="card-kicker">INTERVIEW STRUCTURE</span>
+
+                <div class="mini-info-row">
+                    <span>Interview agenda</span>
+                    <strong>5 stages · 60 minutes</strong>
+                </div>
+
+                <div class="mini-info-row">
+                    <span>Competencies</span>
+                    <strong>5 areas defined</strong>
+                </div>
+
+                <button class="text-action"
+                        onclick="showMessage('Interview structure editor opened.')">
+                    Review interview structure ↗
+                </button>
+
+            </article>
+
+
+            <!-- CANDIDATE QUESTIONS -->
+
+            <article class="dashboard-card questions-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">TWO-WAY PREPARATION</span>
+                        <h2>Candidate questions</h2>
+                    </div>
+
+                    <span class="count-badge" id="questionCount">03 SUBMITTED</span>
+                </div>
+
+                <p class="card-description">
+                    Questions submitted by Jordan ahead of the interview.
+                    Their preferred timing helps you prepare a useful response.
+                </p>
+
+                <div id="employerQuestionsList"></div>
+
+                <div class="question-note">
+                    Questions are shared for preparation. A preference for discussing
+                    something during the interview is not a request to exclude it.
+                </div>
+
+            </article>
+
+
+            <!-- COMPETENCY PREPARATION -->
+
+            <article class="dashboard-card employer-competency-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">PANEL ALIGNMENT</span>
+                        <h2>Areas to explore</h2>
+                    </div>
+                    <span class="count-badge">05</span>
+                </div>
+
+                <p class="card-description">
+                    Keep the conversation focused and consistent.
+                </p>
+
+                <div class="employer-competency">
+                    <span>01</span>
+                    <strong>Communication</strong>
+                    <small>Amara</small>
+                </div>
+
+                <div class="employer-competency">
+                    <span>02</span>
+                    <strong>Strategic thinking</strong>
+                    <small>Amara</small>
+                </div>
+
+                <div class="employer-competency">
+                    <span>03</span>
+                    <strong>Stakeholder management</strong>
+                    <small>Ravi</small>
+                </div>
+
+                <div class="employer-competency">
+                    <span>04</span>
+                    <strong>Content development</strong>
+                    <small>Amara</small>
+                </div>
+
+                <div class="employer-competency">
+                    <span>05</span>
+                    <strong>Planning &amp; organisation</strong>
+                    <small>Ravi</small>
+                </div>
+
+                <button class="text-action"
+                        onclick="showMessage('Competency assignments opened.')">
+                    Manage panel responsibilities ↗
+                </button>
+
+            </article>
+
+
+            <!-- PRIVATE EMPLOYER NOTES -->
+
+            <article class="dashboard-card private-notes-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">EMPLOYER ONLY</span>
+                        <h2>Private panel notes</h2>
+                    </div>
+                    <span class="private-badge">PRIVATE</span>
+                </div>
+
+                <p class="card-description">
+                    Internal preparation notes. Not visible to the candidate.
+                </p>
+
+                <textarea id="privateNotes"
+                          placeholder="Add internal preparation notes for your panel..."></textarea>
+
+                <button class="save-notes-button"
+                        onclick="saveNotes()">
+                    Save private notes
+                </button>
+
+                <div id="notesFeedback" class="notes-feedback"></div>
+
+            </article>
+
+
+            <!-- FOLLOW-UP -->
+
+            <article class="dashboard-card follow-up-card">
+
+                <div class="card-heading">
+                    <div>
+                        <span class="card-kicker">AFTER THE CONVERSATION</span>
+                        <h2>Follow-up plan</h2>
+                    </div>
+                    <span class="count-badge">NEXT STEPS</span>
+                </div>
+
+                <p class="card-description">
+                    Give the candidate clarity on what happens after the interview.
+                </p>
+
+                <label class="form-label" for="decisionDate">
+                    Expected decision date
+                </label>
+
+                <input type="date" id="decisionDate" value="2026-12-22">
+
+                <label class="form-label" for="followUpMessage">
+                    Candidate update
+                </label>
+
+                <select id="followUpMessage">
+                    <option value="Thank you for attending. We will update you on the outcome by the date communicated.">
+                        Thank you and confirm decision timeline
+                    </option>
+                    <option value="Your interview has been completed. We will be in touch with the next steps.">
+                        Confirm interview completion
+                    </option>
+                    <option value="We would like to invite you to the next stage of the selection process.">
+                        Invite to next stage
+                    </option>
+                </select>
+
+                <button class="save-followup-button"
+                        onclick="saveFollowUp()">
+                    Save follow-up plan
+                </button>
+
+                <div id="followUpFeedback" class="notes-feedback"></div>
+
+            </article>
+
+        </section>
+
+
+        <div class="employer-footer-note">
+            <span>i</span>
+            Your internal preparation notes remain private to authorised employer representatives.
+            Shared interview arrangements and candidate-facing updates are managed separately.
+        </div>
+
+    </div>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact-strip">
+
+        <div class="contact-icon">✉</div>
+
+        <div class="contact-copy">
+            <strong>Need assistance?</strong>
+            <span>Sarah Perera, HR Coordinator</span>
+        </div>
+
+        <button onclick="showMessage('Contact information opened.')">
+            Contact organiser <span>↗</span>
+        </button>
+
+    </section>
+
+
+    <footer class="workspace-footer">
+
+        <span>inter<span class="footer-dot">.</span>view</span>
+
+        <span>Better prepared, better interviews.</span>
+
+        <span class="demo-disclaimer">
+            Demonstration workspace · Fictional information
+        </span>
+
+    </footer>
+
+</main>
+</div>
+
+
+<!-- CANDIDATE QUESTION MODAL -->
+
+<div class="question-modal" id="questionModal" aria-hidden="true">
+
+    <div class="question-modal-panel">
+
+        <div class="question-modal-header">
+            <div>
+                <span class="card-kicker">TWO-WAY PREPARATION</span>
+                <h2>Submit a question</h2>
+                <p>Help the interview panel prepare for a more useful conversation.</p>
+            </div>
+
+            <button class="modal-close"
+                    type="button"
+                    onclick="closeQuestionForm()"
+                    aria-label="Close">
+                ×
+            </button>
+        </div>
+
+        <label class="form-label" for="candidateQuestion">
+            Your question
+        </label>
+
+        <textarea id="candidateQuestion"
+                  class="candidate-question-input"
+                  maxlength="500"
+                  placeholder="What would you like to know?"></textarea>
+
+        <div class="question-preference-heading">
+            <strong>When would you prefer to receive an answer?</strong>
+            <span>Choose the timing that works best for this question.</span>
+        </div>
+
+        <label class="timing-option">
+            <input type="radio"
+                   name="questionTiming"
+                   value="before"
+                   checked>
+
+            <span class="timing-option-content">
+                <strong>Answer before the interview</strong>
+                <small>I'd prefer to receive a response in advance.</small>
+            </span>
+        </label>
+
+        <label class="timing-option">
+            <input type="radio"
+                   name="questionTiming"
+                   value="during">
+
+            <span class="timing-option-content">
+                <strong>Bring this up during the interview</strong>
+                <small>I'd prefer to discuss this with the panel.</small>
+            </span>
+        </label>
+
+        <div class="question-privacy-note">
+            <span>i</span>
+            Your question and timing preference will be shared with the
+            authorised interview team. You do not need to explain your preference.
+        </div>
+
+        <div class="question-modal-actions">
+            <button class="modal-cancel-button"
+                    type="button"
+                    onclick="closeQuestionForm()">
+                Cancel
+            </button>
+
+            <button class="modal-submit-button"
+                    type="button"
+                    onclick="submitCandidateQuestion()">
+                Submit question
+            </button>
+        </div>
+
+    </div>
+</div>
+
+
+<div id="toast" class="toast"></div>
+
+
+<script>
+
+/* =========================================
+   QUESTION DATA
+========================================= */
+
+const QUESTION_STORAGE_KEY = "interviewCandidateQuestions";
+
+const starterQuestions = [
+    {
+        id: 1,
+        text: "What would success in this position look like during the first six months?",
+        timing: "during",
+        answer: "",
+        prepared: false,
+        createdAt: "starter"
+    },
+    {
+        id: 2,
+        text: "How does the communications team work with other departments?",
+        timing: "during",
+        answer: "",
+        prepared: false,
+        createdAt: "starter"
+    },
+    {
+        id: 3,
+        text: "What are the organisation's expectations around working arrangements?",
+        timing: "before",
+        answer: "",
+        prepared: false,
+        createdAt: "starter"
+    }
+];
+
+
+function getQuestions() {
+
+    try {
+        const saved = localStorage.getItem(QUESTION_STORAGE_KEY);
+
+        if (saved) {
+            return JSON.parse(saved);
+        }
+
+        localStorage.setItem(
+            QUESTION_STORAGE_KEY,
+            JSON.stringify(starterQuestions)
+        );
+
+        return starterQuestions;
+
+    } catch (error) {
+        return starterQuestions;
+    }
+
+}
+
+
+function saveQuestions(questions) {
+
+    try {
+        localStorage.setItem(
+            QUESTION_STORAGE_KEY,
+            JSON.stringify(questions)
+        );
+
+        return true;
+
+    } catch (error) {
+        showMessage("Unable to save changes in this browser.");
+        return false;
+    }
+
+}
+
+
+/* =========================================
+   VIEW SWITCHING
+========================================= */
+
+function switchView(view) {
+
+    const candidateView = document.getElementById("candidateView");
+    const employerView = document.getElementById("employerView");
+
+    const candidateSwitch = document.getElementById("candidateSwitch");
+    const employerSwitch = document.getElementById("employerSwitch");
+
+    const avatar = document.getElementById("headerAvatar");
+
+    if (view === "employer") {
+
+        candidateView.hidden = true;
+        employerView.hidden = false;
+
+        candidateSwitch.classList.remove("active");
+        employerSwitch.classList.add("active");
+
+        avatar.textContent = "SP";
+
+        renderEmployerQuestions();
+
+    } else {
+
+        candidateView.hidden = false;
+        employerView.hidden = true;
+
+        employerSwitch.classList.remove("active");
+        candidateSwitch.classList.add("active");
+
+        avatar.textContent = "JD";
+
+        renderCandidateQuestions();
+
+    }
+
+}
+
+
+/* =========================================
+   QUESTION FORM
+========================================= */
+
+function openQuestionForm() {
+
+    const modal = document.getElementById("questionModal");
+
+    document.getElementById("candidateQuestion").value = "";
+
+    document.querySelector(
+        'input[name="questionTiming"][value="before"]'
+    ).checked = true;
+
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+
+    setTimeout(function() {
+        document.getElementById("candidateQuestion").focus();
+    }, 100);
+
+}
+
+
+function closeQuestionForm() {
+
+    const modal = document.getElementById("questionModal");
+
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+
+}
+
+
+function submitCandidateQuestion() {
+
+    const input = document.getElementById("candidateQuestion");
+    const questionText = input.value.trim();
+
+    const selectedTiming = document.querySelector(
+        'input[name="questionTiming"]:checked'
+    );
+
+    if (!questionText) {
+        showMessage("Please enter your question first.");
+        input.focus();
+        return;
+    }
+
+    if (!selectedTiming) {
+        showMessage("Please select your preferred timing.");
+        return;
+    }
+
+    const questions = getQuestions();
+
+    const newQuestion = {
+        id: Date.now(),
+        text: questionText,
+        timing: selectedTiming.value,
+        answer: "",
+        prepared: false,
+        createdAt: new Date().toISOString()
+    };
+
+    questions.push(newQuestion);
+
+    if (!saveQuestions(questions)) {
+        return;
+    }
+
+    closeQuestionForm();
+
+    renderCandidateQuestions();
+
+    showMessage("Your question has been submitted.");
+
+}
+
+
+/* =========================================
+   CANDIDATE QUESTION VIEW
+========================================= */
+
+function renderCandidateQuestions() {
+
+    const container = document.getElementById("candidateQuestionsList");
+
+    if (!container) return;
+
+    const questions = getQuestions();
+
+    if (questions.length === 0) {
+
+        container.innerHTML = `
+            <div class="empty-questions">
+                You haven't submitted any questions yet.
+            </div>
+        `;
+
+        return;
+    }
+
+    container.innerHTML = questions.map(function(question) {
+
+        const timingLabel = question.timing === "before"
+            ? "Answer requested before interview"
+            : "For discussion during interview";
+
+        let responseHTML = "";
+
+        if (question.answer && question.answer.trim()) {
+
+            responseHTML = `
+                <div class="candidate-answer">
+                    <span>EMPLOYER RESPONSE</span>
+                    <p>${escapeHTML(question.answer)}</p>
+                </div>
+            `;
+
+        } else if (question.timing === "before") {
+
+            responseHTML = `
+                <div class="candidate-answer-pending">
+                    Response pending
+                </div>
+            `;
+
+        } else if (question.prepared) {
+
+            responseHTML = `
+                <div class="candidate-answer-pending prepared">
+                    Prepared for discussion
+                </div>
+            `;
+
+        }
+
+        return `
+            <article class="candidate-question-entry">
+
+                <div class="candidate-question-top">
+                    <span class="candidate-timing-badge ${question.timing}">
+                        ${timingLabel}
+                    </span>
+                </div>
+
+                <p>${escapeHTML(question.text)}</p>
+
+                ${responseHTML}
+
+            </article>
+        `;
+
+    }).join("");
+
+}
+
+
+/* =========================================
+   EMPLOYER QUESTION VIEW
+========================================= */
+
+function renderEmployerQuestions() {
+
+    const container = document.getElementById("employerQuestionsList");
+
+    if (!container) return;
+
+    const questions = getQuestions();
+
+    const count = questions.length;
+
+    document.getElementById("questionCount").textContent =
+        String(count).padStart(2, "0") + " SUBMITTED";
+
+    document.getElementById("employerQuestionCount").textContent =
+        count + (count === 1 ? " submitted" : " submitted");
+
+    if (count === 0) {
+
+        container.innerHTML = `
+            <div class="empty-questions">
+                No candidate questions have been submitted yet.
+            </div>
+        `;
+
+        return;
+    }
+
+    container.innerHTML = questions.map(function(question, index) {
+
+        const timingLabel = question.timing === "before"
+            ? "ANSWER BEFORE INTERVIEW"
+            : "DISCUSS DURING INTERVIEW";
+
+        let actionHTML = "";
+
+        if (question.timing === "before") {
+
+            actionHTML = `
+                <div class="employer-answer-area">
+
+                    <label for="answer-${question.id}">
+                        Your response to the candidate
+                    </label>
+
+                    <textarea
+                        id="answer-${question.id}"
+                        class="employer-answer-input"
+                        placeholder="Write a response to share with the candidate..."
+                    >${escapeHTML(question.answer || "")}</textarea>
+
+                    <button
+                        class="question-response-button"
+                        onclick="saveQuestionAnswer(${question.id})">
+                        ${question.answer ? "Update response" : "Save response"}
+                    </button>
+
+                    ${
+                        question.answer
+                        ? '<span class="response-saved-label">Response saved</span>'
+                        : ''
+                    }
+
+                </div>
+            `;
+
+        } else {
+
+            actionHTML = `
+                <div class="discussion-preparation">
+
+                    <p>
+                        The candidate would prefer to discuss this
+                        question during the interview.
+                    </p>
+
+                    <button
+                        class="question-response-button discussion-button"
+                        onclick="togglePrepared(${question.id})">
+                        ${question.prepared ? "✓ Prepared for discussion" : "Mark as prepared"}
+                    </button>
+
+                </div>
+            `;
+
+        }
+
+        return `
+            <article class="question-entry dynamic-question-entry">
+
+                <div class="question-top">
+                    <span class="question-category">
+                        QUESTION ${String(index + 1).padStart(2, "0")}
+                    </span>
+
+                    <span class="review-status ${question.answer || question.prepared ? "reviewed" : ""}">
+                        ${question.answer || question.prepared ? "In preparation" : "New"}
+                    </span>
+                </div>
+
+                <p class="employer-question-text">
+                    ${escapeHTML(question.text)}
+                </p>
+
+                <div class="question-timing-label">
+                    ${timingLabel}
+                </div>
+
+                ${actionHTML}
+
+            </article>
+        `;
+
+    }).join("");
+
+}
+
+
+/* =========================================
+   EMPLOYER RESPONSE ACTIONS
+========================================= */
+
+function saveQuestionAnswer(questionId) {
+
+    const textarea = document.getElementById("answer-" + questionId);
+
+    if (!textarea) return;
+
+    const answer = textarea.value.trim();
+
+    if (!answer) {
+        showMessage("Please write a response before saving.");
+        textarea.focus();
+        return;
+    }
+
+    const questions = getQuestions();
+
+    const question = questions.find(function(item) {
+        return item.id === questionId;
+    });
+
+    if (!question) return;
+
+    question.answer = answer;
+
+    if (saveQuestions(questions)) {
+
+        renderEmployerQuestions();
+
+        showMessage("Response saved for the candidate.");
+
+    }
+
+}
+
+
+function togglePrepared(questionId) {
+
+    const questions = getQuestions();
+
+    const question = questions.find(function(item) {
+        return item.id === questionId;
+    });
+
+    if (!question) return;
+
+    question.prepared = !question.prepared;
+
+    if (saveQuestions(questions)) {
+
+        renderEmployerQuestions();
+
+        showMessage(
+            question.prepared
+                ? "Question marked as prepared for discussion."
+                : "Preparation status updated."
+        );
+
+    }
+
+}
+
+
+/* =========================================
+   PRIVATE EMPLOYER NOTES
+========================================= */
+
+function saveNotes() {
+
+    const notes = document.getElementById("privateNotes").value;
+
+    try {
+
+        localStorage.setItem("interviewPrivateNotes", notes);
+
+        document.getElementById("notesFeedback").textContent =
+            "Private notes saved in this demonstration.";
+
+    } catch (error) {
+
+        document.getElementById("notesFeedback").textContent =
+            "Unable to save notes in this browser.";
+
+    }
+
+}
+
+
+/* =========================================
+   FOLLOW-UP PLAN
+========================================= */
+
+function saveFollowUp() {
+
+    const date = document.getElementById("decisionDate").value;
+    const message = document.getElementById("followUpMessage").value;
+
+    if (!date) {
+        showMessage("Please select an expected decision date.");
+        return;
+    }
+
+    document.getElementById("followUpFeedback").textContent =
+        "Follow-up plan saved for " + date + ". " + message;
+
+}
+
+
+/* =========================================
+   NOTIFICATIONS
+========================================= */
+
+function showMessage(message) {
+
+    const toast = document.getElementById("toast");
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    clearTimeout(window.toastTimer);
+
+    window.toastTimer = setTimeout(function() {
+        toast.classList.remove("show");
+    }, 3000);
+
+}
+
+
+/* =========================================
+   SAFE TEXT DISPLAY
+========================================= */
+
+function escapeHTML(value) {
+
+    return String(value).replace(/[&<>"']/g, function(character) {
+
+        const entities = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        };
+
+        return entities[character];
+
+    });
+
+}
+
+
+/* =========================================
+   INITIALISE WORKSPACE
+========================================= */
+
+document.addEventListener("DOMContentLoaded", function() {
+
+    renderCandidateQuestions();
+    renderEmployerQuestions();
+
+    const savedNotes = localStorage.getItem("interviewPrivateNotes");
+
+    if (savedNotes !== null) {
+        document.getElementById("privateNotes").value = savedNotes;
+    }
+
+});
+
+</script>
+
+</body>
+</html>
